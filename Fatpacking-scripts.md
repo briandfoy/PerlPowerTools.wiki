@@ -1,6 +1,6 @@
 One of PerlPowerTools's goals is to create single-file, drop-in replacements of BSD utilities. So far, that's meant that we created single files using only core modules. I think there might be another way through fat-packed programs, mostly because we are getting into areas where we want modular code that all the programs can share. 
 
-(tagging @mknos, @Samuel-k-hy for comments, edits. Just go for it.
+(tagging @mknos, @Samuel-k-hy for comments, edits. Just go for it).
 
 ## Far-reaching problems
 
